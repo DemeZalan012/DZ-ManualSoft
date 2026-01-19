@@ -1,0 +1,14 @@
+C:\Users\demezalan\Documents\Projekt_munkak\ManualManager\obj\Debug\ManualManager.csproj.AssemblyReference.cache
+C:\Users\demezalan\Documents\Projekt_munkak\ManualManager\obj\Debug\ManualManager.Document.resources
+C:\Users\demezalan\Documents\Projekt_munkak\ManualManager\obj\Debug\ManualManager.Properties.Resources.resources
+C:\Users\demezalan\Documents\Projekt_munkak\ManualManager\obj\Debug\ManualManager.csproj.GenerateResource.cache
+C:\Users\demezalan\Documents\Projekt_munkak\ManualManager\obj\Debug\ManualManager.csproj.CoreCompileInputs.cache
+C:\Users\demezalan\Documents\Projekt_munkak\ManualManager\bin\Debug\ManualManager.exe.config
+C:\Users\demezalan\Documents\Projekt_munkak\ManualManager\bin\Debug\ManualManager.exe
+C:\Users\demezalan\Documents\Projekt_munkak\ManualManager\bin\Debug\ManualManager.pdb
+C:\Users\demezalan\Documents\Projekt_munkak\ManualManager\bin\Debug\Newtonsoft.Json.dll
+C:\Users\demezalan\Documents\Projekt_munkak\ManualManager\bin\Debug\Newtonsoft.Json.xml
+C:\Users\demezalan\Documents\Projekt_munkak\ManualManager\obj\Debug\ManualMa.51F4652D.Up2Date
+C:\Users\demezalan\Documents\Projekt_munkak\ManualManager\obj\Debug\ManualManager.exe
+C:\Users\demezalan\Documents\Projekt_munkak\ManualManager\obj\Debug\ManualManager.pdb
+C:\Users\demezalan\Documents\Projekt_munkak\ManualManager\obj\Debug\ManualManager.exe.config
